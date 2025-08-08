@@ -1,0 +1,16 @@
+[
+  {
+    "emp_id": 1,
+    "emp_name": "Ana Popescu",
+    "email": "ana.popescu@endava.com",
+    "status": "active",
+    "hire_date": "2023-05-01"
+  },
+  {
+    "emp_id": 2,
+    "emp_name": "Mihai Ionescu",
+    "email": "mihai.ionescu@endava.com",
+    "status": "active",
+    "hire_date": "2024-02-15"
+  }
+]
